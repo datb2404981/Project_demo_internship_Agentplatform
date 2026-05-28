@@ -1,0 +1,8 @@
+google-genai
+python-dotenv
+motor
+pydantic
+fastapi
+google-auth
+requests
+httpx
